@@ -36,7 +36,7 @@ function EMICalculator() {
   return (
     <div className="container my-5">
       <div className="card shadow-lg p-4 mx-auto" style={{ maxWidth: "450px" }}>
-        <h2 className="text-center text-primary mb-4">💰 EMI Calculator</h2>
+        <h2 className="text-center text-primary mb-4">EMI Calculator</h2>
 
         <div className="mb-3">
           <label className="form-label fw-bold">Loan Amount (₹)</label>
